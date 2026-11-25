@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>登录 · 宠物殡葬与纪念服务管理系统</title>
+<link rel="stylesheet" href="mock.css">
+<style>
+.bgimg{position:absolute;inset:0;opacity:.28;background:
+radial-gradient(circle at 20% 30%,rgba(255,255,255,.25),transparent 40%),
+repeating-linear-gradient(45deg,rgba(255,255,255,.05) 0 2px,transparent 2px 14px);}
+.dots{position:absolute;right:44px;top:40px;display:flex;gap:8px}
+.dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.35)}
+.dots i:first-child{background:var(--brand)}
+</style></head>
+<body><div class="login-wrap">
+  <div class="login-art">
+    <div class="glow"></div><div class="bgimg"></div>
+    <div class="dots"><i></i><i></i><i></i></div>
+    <div style="position:relative">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:26px">
+        <div style="width:44px;height:44px;border-radius:12px;background:var(--brand);display:grid;place-items:center;color:#fff;font-size:20px">爪</div>
+        <div style="color:#fff;font-size:15px;letter-spacing:2px">安宁 · 宠物告别服务</div>
+      </div>
+      <h2>好好说一声再见，<br>让每一份陪伴都被记住</h2>
+      <p>预约、接送、火化、骨灰寄存与纪念页，全流程节点可查，不留一处模糊。</p>
+      <div class="kpi">
+        <div><b>4,860</b><span>累计服务家庭</span></div>
+        <div><b>30<span style="font-size:14px"> 分钟</span></b><span>专员响应</span></div>
+        <div><b>100%</b><span>单独火化录像</span></div>
+      </div>
+      <div class="avatars">
+        <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' fill='%23C98B84'/%3E%3C/svg%3E">
+        <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' fill='%23B5854B'/%3E%3C/svg%3E">
+        <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' fill='%232F4B47'/%3E%3C/svg%3E">
+        <div style="width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.16);display:grid;place-items:center;color:#fff;font-size:12px">+1.2w</div>
+      </div>
+    </div>
+  </div>
+  <div class="login-form">
+    <div class="login-box">
+      <h1 style="font-size:28px;font-weight:600">欢迎回来</h1>
+      <p style="color:var(--t2);margin:8px 0 28px">请使用分配给你的账号登录</p>
+      <div class="field"><label>账号</label><input value="admin" placeholder="请输入账号"></div>
+      <div class="field"><label>密码</label><input type="password" value="admin123" placeholder="请输入密码"></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:22px;font-size:13px;color:var(--t2)">
+        <label style="display:flex;gap:6px;align-items:center"><input type="checkbox" checked>记住我</label>
+        <a style="color:var(--brand)">忘记密码？</a>
+      </div>
+      <a href="admin-dashboard.html" class="btn" style="width:100%">登 录</a>
+      <div style="margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--t3);line-height:2">
+        测试账号：admin / admin123（管理员）<br>
+        staff01 / 123456（服务专员）· cremator01 / 123456（火化师）· owner01 / 123456（宠主）
+      </div>
+    </div>
+  </div>
+</div></body></html>

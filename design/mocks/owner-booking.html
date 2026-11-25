@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>在线预约 · 宠主门户</title>
+<link rel="stylesheet" href="mock.css">
+<style>
+.opt{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-bottom:22px}
+.opt label{border:1px solid #DED7CB;border-radius:12px;padding:16px;cursor:pointer;display:block;background:#fff}
+.opt label.on{border-color:var(--brand);background:var(--brand-l);box-shadow:0 0 0 3px rgba(181,133,75,.1)}
+.opt b{display:block;font-size:15px;margin-bottom:4px}
+.opt p{font-size:13px;color:var(--t2);margin-bottom:8px}
+.opt .p{font-size:18px;font-weight:600;color:var(--brand-d)}
+.tip{background:#FBF7F0;border-left:3px solid var(--brand);border-radius:8px;padding:12px 14px;font-size:13px;color:var(--t2);margin-bottom:22px}
+aside.panel{background:#fff;border-radius:14px;box-shadow:var(--sh);padding:20px;position:sticky;top:88px}
+aside.panel .row{display:flex;justify-content:space-between;font-size:13px;color:var(--t2);margin-bottom:10px}
+aside.panel .tot{display:flex;justify-content:space-between;padding-top:14px;border-top:1px solid var(--line);font-size:15px}
+</style></head>
+<body><div class="portal">
+  <header class="pnav">
+    <div class="brand"><div class="logo">爪</div>安宁宠物告别</div>
+    <a href="owner-home.html">首页</a><a class="on" href="owner-booking.html">在线预约</a>
+    <a href="#">我的订单</a><a href="owner-memorial.html">纪念页</a><a href="#">纪念品</a><a href="#">公告</a>
+    <div class="sp"></div><a href="#" style="display:flex;align-items:center;gap:8px"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Crect width='64' height='64' fill='%23C98B84'/%3E%3C/svg%3E" style="width:32px;height:32px;border-radius:50%">林舒</a>
+  </header>
+  <div class="wrap" style="padding-top:28px">
+    <h1 style="font-size:28px;font-weight:600">在线预约</h1>
+    <p style="color:var(--t2);margin:6px 0 24px">填写宠物信息与上门地址，提交后 30 分钟内会有专员联系你</p>
+    <div style="display:grid;grid-template-columns:1fr 320px;gap:24px;align-items:start">
+      <div>
+        <div class="card" style="margin-bottom:20px">
+          <div class="card-h"><h2>1. 选择服务</h2></div>
+          <div class="opt">
+            <label class="on"><b>单独火化</b><p>独立炉位 · 全程录像 · 骨灰单独装盒</p><div class="p">¥1,880</div></label>
+            <label><b>集体火化</b><p>统一炉位 · 不提供骨灰 · 可参加集体纪念</p><div class="p">¥680</div></label>
+            <label><b>仅接送</b><p>上门接运 · 后续自行安排</p><div class="p">¥260</div></label>
+          </div>
+          <div class="tip">单独火化必须上传过程视频；集体火化不提供骨灰。下单后可在「我的订单」查看每个节点。</div>
+          <div class="grid" style="grid-template-columns:1fr 1fr 1fr">
+            <div class="field"><label>预约日期</label><input type="date" value="2026-11-02"></div>
+            <div class="field"><label>上门时段</label><select><option>08:00 - 10:00</option><option>10:00 - 12:00</option><option>14:00 - 16:00</option><option>16:00 - 18:00</option></select></div>
+            <div class="field"><label>所在区域</label><select><option>滨江区</option><option>西湖区</option><option>余杭区</option><option>拱墅区</option></select></div>
+          </div>
+          <div class="field" style="margin-bottom:0"><label>上门地址</label><input placeholder="街道 / 小区 / 门牌号，方便专员准确找到你"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-h"><h2>2. 宠物信息</h2><div class="sp"></div><span class="tag t-gray">已选档案：豆豆</span></div>
+          <div style="display:grid;grid-template-columns:120px 1fr;gap:20px">
+            <div>
+              <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Crect width='240' height='240' fill='%23F3E7D6'/%3E%3C/svg%3E" style="width:120px;height:120px;border-radius:12px;object-fit:cover">
+              <button class="btn ghost sm" style="width:120px;margin-top:10px">更换照片</button>
+            </div>
+            <div>
+              <div class="grid" style="grid-template-columns:1fr 1fr 1fr">
+                <div class="field"><label>宠物名</label><input value="豆豆"></div>
+                <div class="field"><label>种类</label><select><option>犬</option><option>猫</option><option>其他</option></select></div>
+                <div class="field"><label>品种</label><input value="金毛寻回犬"></div>
+                <div class="field"><label>生日</label><input type="date" value="2013-04-12"></div>
+                <div class="field"><label>离世日期</label><input type="date" value="2026-10-31"></div>
+                <div class="field"><label>体重（kg）</label><input value="28.0"></div>
+              </div>
+              <div class="field" style="margin-bottom:0"><label>想对专员说的话</label><textarea placeholder="例如：家里有老人，请轻声；遗物有一件小毯子要一起带走">希望上门时轻一点，家里有老人，麻烦先打电话。</textarea></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="panel">
+        <h2 style="font-size:17px;font-weight:600;margin-bottom:16px">费用明细</h2>
+        <div class="row"><span>单独火化</span><span>¥1,880.00</span></div>
+        <div class="row"><span>市区上门接送</span><span>已含</span></div>
+        <div class="row"><span>骨灰盒（基础款）</span><span>¥0.00</span></div>
+        <div class="row"><span>纪念页</span><span>免费</span></div>
+        <div class="tot"><span>合计</span><span class="price" style="font-size:20px">¥1,880.00</span></div>
+        <button class="btn" style="width:100%;margin-top:18px;height:44px">提交预约</button>
+        <p style="font-size:12px;color:var(--t3);margin-top:12px;line-height:1.8">提交即表示同意《服务协议》。如临时改变安排，可联系专员改约。</p>
+      </aside>
+    </div>
+  </div>
+</div></body></html>

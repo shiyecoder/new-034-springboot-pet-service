@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>服务订单 · 管理端</title>
+<link rel="stylesheet" href="mock.css"></head>
+<body><div class="shell">
+  <aside class="side">
+    <div class="brand"><div class="logo">爪</div><div><b>安宁宠物告别</b><small>运营管理后台</small></div></div>
+    <nav class="nav">
+      <a href="admin-dashboard.html"><span class="ico">▦</span>数据看板</a>
+      <div class="grp">业务办理</div>
+      <a class="on" href="admin-orders.html"><span class="ico">▤</span>服务订单</a>
+      <a href="#"><span class="ico">🐾</span>宠物档案</a>
+      <a href="#"><span class="ico">🔥</span>火化登记</a>
+      <a href="#"><span class="ico">⚱</span>骨灰寄存</a>
+      <div class="grp">纪念服务</div>
+      <a href="#"><span class="ico">♡</span>纪念页</a>
+      <a href="#"><span class="ico">🎁</span>纪念品</a>
+      <a href="#"><span class="ico">¥</span>服务定价</a>
+      <div class="grp">系统</div>
+      <a href="#"><span class="ico">▣</span>公告管理</a>
+      <a href="#"><span class="ico">≡</span>操作日志</a>
+    </nav>
+    <div class="me"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Crect width='64' height='64' fill='%23B5854B'/%3E%3C/svg%3E"><span>管理员 · 周敏</span></div>
+  </aside>
+  <div class="main">
+    <header class="top"><h1>服务订单</h1><span class="crumb">/ 业务办理 / 服务订单</span><div class="sp"></div><div class="bell">🔔</div></header>
+    <div class="content">
+      <div class="card">
+        <div class="filters">
+          <input placeholder="订单号 / 宠物名 / 宠主" style="width:220px">
+          <select><option>全部服务类型</option><option>单独火化</option><option>集体火化</option><option>仅接送</option></select>
+          <select><option>全部状态</option><option>待接单</option><option>已接单</option><option>已接送</option><option>已火化</option><option>已完成</option></select>
+          <input type="date" style="width:170px" value="2026-10-01">
+          <button class="btn">查询</button><button class="btn ghost">重置</button>
+          <div style="flex:1"></div><button class="btn ghost">导出</button>
+        </div>
+        <table>
+          <thead><tr><th>订单号</th><th>宠物</th><th>宠主</th><th>服务类型</th><th>预约时间</th><th>金额</th><th>状态</th><th style="text-align:right">操作</th></tr></thead>
+          <tbody>
+            <tr><td>SO20261031001</td><td><div style="display:flex;align-items:center;gap:10px"><img class="thumb" src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='104' height='78'%3E%3Crect width='104' height='78' fill='%23F3E7D6'/%3E%3C/svg%3E"><b>豆豆</b></div></td><td>林舒</td><td>单独火化</td><td>2026-10-31 14:30</td><td>¥1,880.00</td><td><span class="tag t-warn">待接单</span></td><td style="text-align:right"><button class="btn link">详情</button><button class="btn link">派单</button></td></tr>
+            <tr><td>SO20261030007</td><td><div style="display:flex;align-items:center;gap:10px"><img class="thumb" src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='104' height='78'%3E%3Crect width='104' height='78' fill='%23EFE6DC'/%3E%3C/svg%3E"><b>花卷</b></div></td><td>周景行</td><td>集体火化</td><td>2026-10-30 09:00</td><td>¥680.00</td><td><span class="tag t-info">已接单</span></td><td style="text-align:right"><button class="btn link">详情</button><button class="btn link">改派</button></td></tr>
+            <tr><td>SO20261029013</td><td><div style="display:flex;align-items:center;gap:10px"><img class="thumb" src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='104' height='78'%3E%3Crect width='104' height='78' fill='%23F5EDE4'/%3E%3C/svg%3E"><b>阿黄</b></div></td><td>许知远</td><td>单独火化</td><td>2026-10-29 16:00</td><td>¥1,880.00</td><td><span class="tag t-info">已接送</span></td><td style="text-align:right"><button class="btn link">详情</button></td></tr>
+            <tr><td>SO20261028002</td><td><div style="display:flex;align-items:center;gap:10px"><img class="thumb" src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='104' height='78'%3E%3Crect width='104' height='78' fill='%23EDE7DF'/%3E%3C/svg%3E"><b>小满</b></div></td><td>陈以宁</td><td>仅接送</td><td>2026-10-28 11:20</td><td>¥260.00</td><td><span class="tag t-brand">已火化</span></td><td style="text-align:right"><button class="btn link">详情</button></td></tr>
+            <tr><td>SO20261027009</td><td><div style="display:flex;align-items:center;gap:10px"><img class="thumb" src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='104' height='78'%3E%3Crect width='104' height='78' fill='%23F1EAE0'/%3E%3C/svg%3E"><b>团子</b></div></td><td>高见</td><td>单独火化</td><td>2026-10-27 08:40</td><td>¥2,180.00</td><td><span class="tag t-ok">已完成</span></td><td style="text-align:right"><button class="btn link">详情</button></td></tr>
+          </tbody>
+        </table>
+        <div style="display:flex;align-items:center;margin-top:16px;font-size:13px;color:var(--t2)">
+          <span>共 128 条</span>
+          <select style="height:30px;border:1px solid #DED7CB;border-radius:8px;margin-left:12px;padding:0 8px"><option>10 条/页</option><option>20 条/页</option><option>50 条/页</option></select>
+          <div style="flex:1"></div>
+          <div style="display:flex;gap:6px">
+            <span style="width:32px;height:32px;display:grid;place-items:center;border-radius:8px;border:1px solid var(--line)">‹</span>
+            <span style="width:32px;height:32px;display:grid;place-items:center;border-radius:8px;background:var(--brand);color:#fff">1</span>
+            <span style="width:32px;height:32px;display:grid;place-items:center;border-radius:8px;border:1px solid var(--line)">2</span>
+            <span style="width:32px;height:32px;display:grid;place-items:center;border-radius:8px;border:1px solid var(--line)">3</span>
+            <span style="width:32px;height:32px;display:grid;place-items:center;border-radius:8px;border:1px solid var(--line)">›</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></body></html>

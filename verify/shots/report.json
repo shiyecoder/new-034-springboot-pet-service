@@ -1,0 +1,236 @@
+{
+  "pages": [
+    {
+      "file": "01_login.png",
+      "name": "login",
+      "broken": [],
+      "scrollH": 900,
+      "text": "安宁宠物告别 AN NING PET FAREWELL 好好说一声再见， 让每一份陪伴都被记住 预约、接送、单独或集体火"
+    },
+    {
+      "file": "02_register.png",
+      "name": "register",
+      "broken": [],
+      "scrollH": 900,
+      "text": "安宁宠物告别 AN NING PET FAREWELL 好好说一声再见， 让每一份陪伴都被记住 预约、接送、单独或集体火"
+    },
+    {
+      "file": "03_admin-dashboard.png",
+      "name": "admin-dashboard",
+      "broken": [],
+      "scrollH": 900,
+      "text": "安宁宠物告别 运营管理后台 数据看板 待接单池 我的在途 今日火化 火化记录 业务办理 服务订单 宠物档案 火化登记 骨"
+    },
+    {
+      "file": "04_admin-orders.png",
+      "name": "admin-orders",
+      "broken": [],
+      "scrollH": 982,
+      "text": "安宁宠物告别 运营管理后台 数据看板 待接单池 我的在途 今日火化 火化记录 业务办理 服务订单 宠物档案 火化登记 骨"
+    },
+    {
+      "file": "05_admin-pets.png",
+      "name": "admin-pets",
+      "broken": [],
+      "scrollH": 902,
+      "text": "安宁宠物告别 运营管理后台 数据看板 待接单池 我的在途 今日火化 火化记录 业务办理 服务订单 宠物档案 火化登记 骨"
+    },
+    {
+      "file": "06_admin-cremations.png",
+      "name": "admin-cremations",
+      "broken": [],
+      "scrollH": 1036,
+      "text": "安宁宠物告别 运营管理后台 数据看板 待接单池 我的在途 今日火化 火化记录 业务办理 服务订单 宠物档案 火化登记 骨"
+    },
+    {
+      "file": "07_admin-storages.png",
+      "name": "admin-storages",
+      "broken": [],
+      "scrollH": 1087,
+      "text": "安宁宠物告别 运营管理后台 数据看板 待接单池 我的在途 今日火化 火化记录 业务办理 服务订单 宠物档案 火化登记 骨"
+    },
+    {
+      "file": "08_admin-memorials.png",
+      "name": "admin-memorials",
+      "broken": [],
+      "scrollH": 932,
+      "text": "安宁宠物告别 运营管理后台 数据看板 待接单池 我的在途 今日火化 火化记录 业务办理 服务订单 宠物档案 火化登记 骨"
+    },
+    {
+      "file": "09_admin-goods.png",
+      "name": "admin-goods",
+      "broken": [],
+      "scrollH": 900,
+      "text": "安宁宠物告别 运营管理后台 数据看板 待接单池 我的在途 今日火化 火化记录 业务办理 服务订单 宠物档案 火化登记 骨"
+    },
+    {
+      "file": "10_admin-goods-orders.png",
+      "name": "admin-goods-orders",
+      "broken": [],
+      "scrollH": 912,
+      "text": "安宁宠物告别 运营管理后台 数据看板 待接单池 我的在途 今日火化 火化记录 业务办理 服务订单 宠物档案 火化登记 骨"
+    },
+    {
+      "file": "11_admin-services.png",
+      "name": "admin-services",
+      "broken": [],
+      "scrollH": 900,
+      "text": "安宁宠物告别 运营管理后台 数据看板 待接单池 我的在途 今日火化 火化记录 业务办理 服务订单 宠物档案 火化登记 骨"
+    },
+    {
+      "file": "12_admin-reminds.png",
+      "name": "admin-reminds",
+      "broken": [],
+      "scrollH": 900,
+      "text": "安宁宠物告别 运营管理后台 数据看板 待接单池 我的在途 今日火化 火化记录 业务办理 服务订单 宠物档案 火化登记 骨"
+    },
+    {
+      "file": "13_admin-notices.png",
+      "name": "admin-notices",
+      "broken": [],
+      "scrollH": 900,
+      "text": "安宁宠物告别 运营管理后台 数据看板 待接单池 我的在途 今日火化 火化记录 业务办理 服务订单 宠物档案 火化登记 骨"
+    },
+    {
+      "file": "14_admin-users.png",
+      "name": "admin-users",
+      "broken": [],
+      "scrollH": 900,
+      "text": "安宁宠物告别 运营管理后台 数据看板 待接单池 我的在途 今日火化 火化记录 业务办理 服务订单 宠物档案 火化登记 骨"
+    },
+    {
+      "file": "15_admin-roles.png",
+      "name": "admin-roles",
+      "broken": [],
+      "scrollH": 900,
+      "text": "安宁宠物告别 运营管理后台 数据看板 待接单池 我的在途 今日火化 火化记录 业务办理 服务订单 宠物档案 火化登记 骨"
+    },
+    {
+      "file": "16_admin-menus.png",
+      "name": "admin-menus",
+      "broken": [],
+      "scrollH": 1397,
+      "text": "安宁宠物告别 运营管理后台 数据看板 待接单池 我的在途 今日火化 火化记录 业务办理 服务订单 宠物档案 火化登记 骨"
+    },
+    {
+      "file": "17_admin-logs.png",
+      "name": "admin-logs",
+      "broken": [],
+      "scrollH": 900,
+      "text": "安宁宠物告别 运营管理后台 数据看板 待接单池 我的在途 今日火化 火化记录 业务办理 服务订单 宠物档案 火化登记 骨"
+    },
+    {
+      "file": "18_admin-profile.png",
+      "name": "admin-profile",
+      "broken": [],
+      "scrollH": 900,
+      "text": "安宁宠物告别 运营管理后台 数据看板 待接单池 我的在途 今日火化 火化记录 业务办理 服务订单 宠物档案 火化登记 骨"
+    },
+    {
+      "file": "19_staff-dispatch.png",
+      "name": "staff-dispatch",
+      "broken": [],
+      "scrollH": 1094,
+      "text": "调度台 服务专员 · 上门接送 待接单池 我的在途 宠物档案 骨灰寄存 寄存提醒 公告管理 个人中心 赵一鸣 服务专员 "
+    },
+    {
+      "file": "20_staff-my-orders.png",
+      "name": "staff-my-orders",
+      "broken": [],
+      "scrollH": 900,
+      "text": "调度台 服务专员 · 上门接送 待接单池 我的在途 宠物档案 骨灰寄存 寄存提醒 公告管理 个人中心 赵一鸣 服务专员 "
+    },
+    {
+      "file": "21_staff-profile.png",
+      "name": "staff-profile",
+      "broken": [],
+      "scrollH": 900,
+      "text": "调度台 服务专员 · 上门接送 待接单池 我的在途 宠物档案 骨灰寄存 寄存提醒 公告管理 个人中心 赵一鸣 服务专员 "
+    },
+    {
+      "file": "22_cremator-cremation-today.png",
+      "name": "cremator-cremation-today",
+      "broken": [],
+      "scrollH": 900,
+      "text": "火化工作台 火化师 · 编号与录像 今日火化 火化记录 宠物档案 火化登记 公告管理 个人中心 李国强 火化师 今日火化"
+    },
+    {
+      "file": "23_cremator-cremation-records.png",
+      "name": "cremator-cremation-records",
+      "broken": [],
+      "scrollH": 982,
+      "text": "火化工作台 火化师 · 编号与录像 今日火化 火化记录 宠物档案 火化登记 公告管理 个人中心 李国强 火化师 火化记录"
+    },
+    {
+      "file": "24_cremator-pets.png",
+      "name": "cremator-pets",
+      "broken": [],
+      "scrollH": 902,
+      "text": "火化工作台 火化师 · 编号与录像 今日火化 火化记录 宠物档案 火化登记 公告管理 个人中心 李国强 火化师 宠物档案"
+    },
+    {
+      "file": "25_owner-home.png",
+      "name": "owner-home",
+      "broken": [],
+      "scrollH": 4225,
+      "text": "安宁宠物告别 首页 在线预约 我的宠物 我的订单 纪念页 纪念品 公告 400-800-1234 林舒 24 小时接待 "
+    },
+    {
+      "file": "26_owner-booking.png",
+      "name": "owner-booking",
+      "broken": [],
+      "scrollH": 1662,
+      "text": "安宁宠物告别 首页 在线预约 我的宠物 我的订单 纪念页 纪念品 公告 400-800-1234 林舒 在线预约 填写下"
+    },
+    {
+      "file": "27_owner-my-pets.png",
+      "name": "owner-my-pets",
+      "broken": [],
+      "scrollH": 1980,
+      "text": "安宁宠物告别 首页 在线预约 我的宠物 我的订单 纪念页 纪念品 公告 400-800-1234 林舒 我的宠物 档案里"
+    },
+    {
+      "file": "28_owner-my-orders.png",
+      "name": "owner-my-orders",
+      "broken": [],
+      "scrollH": 1298,
+      "text": "安宁宠物告别 首页 在线预约 我的宠物 我的订单 纪念页 纪念品 公告 400-800-1234 林舒 我的订单 每一次"
+    },
+    {
+      "file": "29_owner-memorial-list.png",
+      "name": "owner-memorial-list",
+      "broken": [],
+      "scrollH": 1440,
+      "text": "安宁宠物告别 首页 在线预约 我的宠物 我的订单 纪念页 纪念品 公告 400-800-1234 林舒 纪念页 给它留一"
+    },
+    {
+      "file": "30_owner-goods.png",
+      "name": "owner-goods",
+      "broken": [],
+      "scrollH": 1591,
+      "text": "安宁宠物告别 首页 在线预约 我的宠物 我的订单 纪念页 纪念品 公告 400-800-1234 林舒 纪念品定制 骨灰"
+    },
+    {
+      "file": "31_owner-notices.png",
+      "name": "owner-notices",
+      "broken": [],
+      "scrollH": 900,
+      "text": "安宁宠物告别 首页 在线预约 我的宠物 我的订单 纪念页 纪念品 公告 400-800-1234 林舒 服务公告 停炉检"
+    },
+    {
+      "file": "32_owner-profile.png",
+      "name": "owner-profile",
+      "broken": [],
+      "scrollH": 910,
+      "text": "安宁宠物告别 首页 在线预约 我的宠物 我的订单 纪念页 纪念品 公告 400-800-1234 林舒 更换头像 林舒 "
+    },
+    {
+      "file": "33_owner-memorial-detail.png",
+      "name": "owner-memorial-detail",
+      "broken": [],
+      "scrollH": 1440,
+      "text": "安宁宠物告别 首页 在线预约 我的宠物 我的订单 纪念页 纪念品 公告 400-800-1234 林舒 纪念页 给它留一"
+    }
+  ],
+  "errors": []
+}

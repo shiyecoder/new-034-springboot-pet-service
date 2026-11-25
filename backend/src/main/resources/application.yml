@@ -1,0 +1,55 @@
+server:
+  port: 8082
+  servlet:
+    encoding:
+      charset: UTF-8
+      force: true
+
+spring:
+  application:
+    name: pet-funeral
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://127.0.0.1:3306/new_034?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
+    username: root
+    password: 123456
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 2
+  servlet:
+    multipart:
+      max-file-size: 200MB
+      max-request-size: 210MB
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: GMT+8
+    default-property-inclusion: non_null
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.nologging.NoLoggingImpl
+  global-config:
+    banner: false
+    db-config:
+      id-type: auto
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+
+app:
+  upload-dir: ./uploads
+  # 寄存到期预警天数（需求文档 3.4 第 3 条：到期前 30 天提醒）
+  storage-remind-days: 30
+  # 逾期多少天按无主处理（需两次通知）
+  ownerless-days: 90
+  jwt:
+    secret: pet-funeral-new-034-jwt-secret-key-please-change-in-production-2026
+    expire-seconds: 86400
+
+logging:
+  level:
+    root: INFO
+    com.pet.funeral: INFO
+  file:
+    name: logs/app.log

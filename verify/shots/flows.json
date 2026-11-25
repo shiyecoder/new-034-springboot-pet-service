@@ -1,0 +1,35 @@
+{
+  "steps": [
+    {
+      "step": "owner 预约下单",
+      "ok": true,
+      "detail": "http://127.0.0.1:5172/portal/booking"
+    },
+    {
+      "step": "staff 接单",
+      "ok": true,
+      "detail": "http://127.0.0.1:5172/dispatch"
+    },
+    {
+      "step": "staff 上门接送",
+      "ok": true,
+      "detail": "接送登记"
+    },
+    {
+      "step": "cremator 火化登记",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "admin 办理骨灰寄存",
+      "ok": true,
+      "detail": "http://127.0.0.1:5172/storages"
+    },
+    {
+      "step": "owner 创建纪念页",
+      "ok": true,
+      "detail": "http://127.0.0.1:5172/portal/memorial/40"
+    }
+  ],
+  "pageErrors": []
+}

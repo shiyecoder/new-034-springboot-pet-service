@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>数据看板 · 管理端</title>
+<link rel="stylesheet" href="mock.css">
+<style>
+.chart{height:190px;border-radius:10px;position:relative;overflow:hidden;background:#FBFAF7}
+.bars{display:flex;align-items:flex-end;gap:14px;height:150px;padding:16px 18px 0}
+.bars i{flex:1;background:linear-gradient(180deg,#C99E68,#B5854B);border-radius:5px 5px 0 0;display:block}
+.donut{width:132px;height:132px;border-radius:50%;margin:14px auto 0;background:conic-gradient(var(--brand) 0 46%,var(--info) 46% 74%,var(--pink) 74% 92%,#E6E0D6 92% 100%);position:relative}
+.donut:after{content:"";position:absolute;inset:26px;border-radius:50%;background:#fff}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:12px;font-size:12px;color:var(--t2)}
+.legend i{width:8px;height:8px;border-radius:2px;display:inline-block;margin-right:5px}
+</style></head>
+<body><div class="shell">
+  <aside class="side">
+    <div class="brand"><div class="logo">爪</div><div><b>安宁宠物告别</b><small>运营管理后台</small></div></div>
+    <nav class="nav">
+      <a class="on" href="admin-dashboard.html"><span class="ico">▦</span>数据看板</a>
+      <div class="grp">业务办理</div>
+      <a href="admin-orders.html"><span class="ico">▤</span>服务订单</a>
+      <a href="#"><span class="ico">🐾</span>宠物档案</a>
+      <a href="#"><span class="ico">🔥</span>火化登记</a>
+      <a href="#"><span class="ico">⚱</span>骨灰寄存</a>
+      <div class="grp">纪念服务</div>
+      <a href="#"><span class="ico">♡</span>纪念页</a>
+      <a href="#"><span class="ico">🎁</span>纪念品</a>
+      <a href="#"><span class="ico">¥</span>服务定价</a>
+      <div class="grp">系统</div>
+      <a href="#"><span class="ico">▣</span>公告管理</a>
+      <a href="#"><span class="ico">☰</span>菜单管理</a>
+      <a href="#"><span class="ico">👤</span>角色管理</a>
+      <a href="#"><span class="ico">≡</span>操作日志</a>
+    </nav>
+    <div class="me"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Crect width='64' height='64' fill='%23B5854B'/%3E%3C/svg%3E"><span>管理员 · 周敏</span></div>
+  </aside>
+  <div class="main">
+    <header class="top"><h1>数据看板</h1><span class="crumb">/ 2026-11-01 周日</span><div class="sp"></div><div class="bell">🔔</div></header>
+    <div class="content">
+      <div class="grid s6">
+        <div class="stat"><div class="k">今日预约</div><div class="v">12</div><div class="d">较昨日 +3</div></div>
+        <div class="stat g"><div class="k">待接单</div><div class="v">5</div><div class="d">最长等待 18 分钟</div></div>
+        <div class="stat b"><div class="k">在途订单</div><div class="v">9</div><div class="d">接送中 4 / 火化中 5</div></div>
+        <div class="stat p"><div class="k">本月营收</div><div class="v">¥86,420</div><div class="d">环比 +12.4%</div></div>
+        <div class="stat"><div class="k">寄存中骨灰</div><div class="v">137</div><div class="d">30 天内到期 8</div></div>
+        <div class="stat g"><div class="k">纪念页</div><div class="v">268</div><div class="d">累计访问 9,431</div></div>
+      </div>
+      <div class="grid" style="grid-template-columns:1.5fr 1fr;margin-top:16px">
+        <div class="card"><div class="card-h"><h2>近 7 日订单趋势</h2><div class="sp"></div><span class="tag t-brand">按日</span></div>
+          <div class="chart"><div class="bars">
+            <i style="height:52%"></i><i style="height:66%"></i><i style="height:44%"></i><i style="height:78%"></i><i style="height:60%"></i><i style="height:88%"></i><i style="height:72%"></i>
+          </div></div>
+          <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--t3);padding:6px 18px 0">
+            <span>10-26</span><span>10-27</span><span>10-28</span><span>10-29</span><span>10-30</span><span>10-31</span><span>11-01</span></div>
+        </div>
+        <div class="card"><div class="card-h"><h2>服务类型占比</h2></div>
+          <div class="donut"></div>
+          <div class="legend"><span><i style="background:var(--brand)"></i>单独火化 46%</span><span><i style="background:var(--info)"></i>集体火化 28%</span><span><i style="background:var(--pink)"></i>仅接送 18%</span><span><i style="background:#E6E0D6"></i>其他 8%</span></div>
+        </div>
+      </div>
+      <div class="grid s3" style="margin-top:16px">
+        <div class="card"><div class="card-h"><h2>火化师工作量</h2></div>
+          <div style="display:flex;flex-direction:column;gap:12px">
+            <div><div style="display:flex;justify-content:space-between;font-size:13px"><span>李国强</span><span>38 单</span></div><div style="height:6px;background:#F0EEE9;border-radius:3px;margin-top:6px"><div style="width:86%;height:6px;background:var(--brand);border-radius:3px"></div></div></div>
+            <div><div style="display:flex;justify-content:space-between;font-size:13px"><span>王海燕</span><span>31 单</span></div><div style="height:6px;background:#F0EEE9;border-radius:3px;margin-top:6px"><div style="width:70%;height:6px;background:var(--brand);border-radius:3px"></div></div></div>
+            <div><div style="display:flex;justify-content:space-between;font-size:13px"><span>陈志远</span><span>24 单</span></div><div style="height:6px;background:#F0EEE9;border-radius:3px;margin-top:6px"><div style="width:54%;height:6px;background:var(--brand);border-radius:3px"></div></div></div>
+          </div>
+        </div>
+        <div class="card"><div class="card-h"><h2>寄存到期提醒</h2></div>
+          <div class="tl">
+            <div class="n now"><b>B-0312 · 豆豆</b><span>11-05 到期 · 剩余 4 天</span></div>
+            <div class="n done"><b>B-0288 · 花卷</b><span>11-18 到期 · 剩余 17 天</span></div>
+            <div class="n"><b>B-0264 · 阿黄</b><span>11-27 到期 · 剩余 26 天</span></div>
+          </div>
+        </div>
+        <div class="card"><div class="card-h"><h2>待办</h2></div>
+          <div style="display:flex;flex-direction:column;gap:10px;font-size:13px">
+            <div style="display:flex;justify-content:space-between"><span>订单待接单</span><b style="color:var(--warn)">5</b></div>
+            <div style="display:flex;justify-content:space-between"><span>火化待登记</span><b style="color:var(--warn)">3</b></div>
+            <div style="display:flex;justify-content:space-between"><span>视频待上传</span><b style="color:var(--info)">2</b></div>
+            <div style="display:flex;justify-content:space-between"><span>纪念页待审核</span><b style="color:var(--t2)">1</b></div>
+            <div style="display:flex;justify-content:space-between"><span>寄存逾期无主</span><b style="color:var(--danger)">0</b></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></body></html>

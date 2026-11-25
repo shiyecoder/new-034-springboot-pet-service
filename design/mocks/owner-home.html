@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>首页 · 宠主门户</title>
+<link rel="stylesheet" href="mock.css">
+<style>
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:18px}
+.flow .s{background:#fff;border-radius:14px;padding:18px;box-shadow:var(--sh)}
+.flow .s b{display:block;font-size:15px;margin:10px 0 6px}
+.flow .s p{font-size:13px;color:var(--t2)}
+.flow .s .no{width:28px;height:28px;border-radius:50%;background:var(--brand-l);color:var(--brand-d);display:grid;place-items:center;font-weight:600;font-size:13px}
+.mem{background:#fff;border-radius:14px;overflow:hidden;box-shadow:var(--sh)}
+.mem .cover{aspect-ratio:16/10;background:linear-gradient(135deg,#C98B84,#B5854B);position:relative}
+.mem .cover span{position:absolute;left:16px;bottom:14px;color:#fff;font-size:15px;letter-spacing:1px}
+.mem .b{padding:14px 16px 18px}
+.mem .b p{font-size:13px;color:var(--t2);line-height:1.7}
+.foot{border-top:1px solid var(--line);margin-top:56px;padding:28px 0;color:var(--t3);font-size:13px;display:flex;justify-content:space-between}
+</style></head>
+<body><div class="portal">
+  <header class="pnav">
+    <div class="brand"><div class="logo">爪</div>安宁宠物告别</div>
+    <a class="on" href="owner-home.html">首页</a>
+    <a href="owner-booking.html">在线预约</a>
+    <a href="#">我的订单</a>
+    <a href="owner-memorial.html">纪念页</a>
+    <a href="#">纪念品</a>
+    <a href="#">公告</a>
+    <div class="sp"></div>
+    <a href="#" style="display:flex;align-items:center;gap:8px"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Crect width='64' height='64' fill='%23C98B84'/%3E%3C/svg%3E" style="width:32px;height:32px;border-radius:50%">林舒</a>
+  </header>
+  <div class="wrap">
+    <section class="hero">
+      <div class="art"></div>
+      <h1>陪它走完最后一程，<br>然后好好记住它</h1>
+      <p>24 小时接待 · 30 分钟专员响应 · 单独火化全程录像 · 骨灰编号唯一可查</p>
+      <div class="btns"><a href="owner-booking.html" class="btn">立即预约</a><a href="#" class="btn ghost">了解服务流程</a></div>
+    </section>
+
+    <section class="sec">
+      <h2>服务流程</h2>
+      <p class="sub">每一步都有记录，你可以随时查看进度</p>
+      <div class="flow">
+        <div class="s"><div class="no">1</div><b>在线预约</b><p>选择服务类型、时间与上门地址</p></div>
+        <div class="s"><div class="no">2</div><b>专员接送</b><p>30 分钟内响应，核对宠物信息与遗物</p></div>
+        <div class="s"><div class="no">3</div><b>单独/集体火化</b><p>单独火化全程录像，可远程观看</p></div>
+        <div class="s"><div class="no">4</div><b>骨灰装盒编号</b><p>现场领取或办理寄存，编号唯一</p></div>
+        <div class="s"><div class="no">5</div><b>纪念页</b><p>上传照片与寄语，纪念日提醒</p></div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <h2>服务与定价</h2>
+      <p class="sub">价格公开透明，无隐藏收费</p>
+      <div class="grid s3">
+        <div class="pcard"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect width='400' height='300' fill='%23F3E7D6'/%3E%3C/svg%3E"><div class="b"><h3>单独火化</h3><p>独立炉位，全程录像，骨灰单独装盒</p><div style="margin-top:10px"><span class="price">¥1,880</span> <span style="font-size:12px;color:var(--t3)">起 / 含接送</span></div></div></div>
+        <div class="pcard"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect width='400' height='300' fill='%23EFE6DC'/%3E%3C/svg%3E"><div class="b"><h3>集体火化</h3><p>统一炉位，不提供骨灰，可参加集体纪念</p><div style="margin-top:10px"><span class="price">¥680</span> <span style="font-size:12px;color:var(--t3)">起 / 含接送</span></div></div></div>
+        <div class="pcard"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Crect width='400' height='300' fill='%23F5EDE4'/%3E%3C/svg%3E"><div class="b"><h3>仅接送</h3><p>上门接运，自行安排后续处理</p><div style="margin-top:10px"><span class="price">¥260</span> <span style="font-size:12px;color:var(--t3)">起 / 市区</span></div></div></div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <h2>他们的纪念页</h2>
+      <p class="sub">公开纪念墙 · 已有 268 个家庭留下故事</p>
+      <div class="grid s3">
+        <div class="mem"><div class="cover" style="background:linear-gradient(135deg,#C98B84,#A9736C)"><span>豆豆 · 2013-2026</span></div><div class="b"><p>“你总在门口等我回家，这次换我送你。”</p><div style="margin-top:10px;font-size:12px;color:var(--t3)">林舒 · 纪念页访问 421</div></div></div>
+        <div class="mem"><div class="cover" style="background:linear-gradient(135deg,#B5854B,#8E6535)"><span>花卷 · 2018-2026</span></div><div class="b"><p>“沙发那个凹陷还在，你只是去晒太阳了。”</p><div style="margin-top:10px;font-size:12px;color:var(--t3)">周景行 · 纪念页访问 268</div></div></div>
+        <div class="mem"><div class="cover" style="background:linear-gradient(135deg,#7C8E86,#4E625C)"><span>阿黄 · 2011-2026</span></div><div class="b"><p>“十五年了，谢谢你一直都在。”</p><div style="margin-top:10px;font-size:12px;color:var(--t3)">许知远 · 纪念页访问 902</div></div></div>
+      </div>
+    </section>
+
+    <div class="foot"><span>安宁宠物告别 · 24 小时服务热线 400-800-1234</span><span>浙ICP备 2026000000 号</span></div>
+  </div>
+</div></body></html>
